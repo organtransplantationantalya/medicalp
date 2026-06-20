@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organ Transplant Center — Medical Park Antalya Hospital</title>
+<meta name="description" content="Medical Park Antalya Hospital Organ Transplant Center — liver and kidney transplants with world-class success rates. 4,000+ transplants performed.">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* ===== HERO (red/white corporate) ===== */
+.hero{position:relative;background:linear-gradient(135deg,#73101A 0%,#C8102E 55%,#E11B22 100%);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 600px at 88% 10%,rgba(255,255,255,.12),transparent 55%),radial-gradient(600px 500px at 0% 100%,rgba(90,11,18,.5),transparent 55%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:88px}
+.hero .eyebrow--light{color:#fff;opacity:.9}
+.hero .eyebrow--light::before{background:#fff;opacity:.6}
+.hero h1{margin:18px 0 18px;color:#fff;font-size:clamp(42px,5.6vw,74px)}
+.hero-lead{font-size:clamp(17px,1.5vw,21px);color:rgba(255,255,255,.9);max-width:42ch;line-height:1.55;margin-bottom:8px}
+.hero-actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.hero .btn--warm{background:#fff;color:var(--teal-600);box-shadow:0 14px 34px -12px rgba(0,0,0,.4)}
+.hero .btn--warm:hover{background:#fff;filter:none;transform:translateY(-2px)}
+.hero .btn--ghost{border-color:rgba(255,255,255,.55)}
+.hero-mini{display:flex;gap:34px;margin-top:42px;flex-wrap:wrap}
+.hero-mini>div{display:flex;flex-direction:column}
+.hero-mini b{font-family:var(--ff-display);font-size:34px;line-height:1;color:#fff}
+.hero-mini span{font-size:12.5px;color:rgba(255,255,255,.75);margin-top:6px;letter-spacing:.01em}
+.hero-visual{position:relative}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);aspect-ratio:7/6}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-badge{position:absolute;left:-22px;bottom:30px;background:#fff;color:var(--ink-900);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:14px;max-width:260px}
+.hero-badge .ic{width:46px;height:46px;border-radius:12px;background:var(--teal-100);display:grid;place-items:center;flex:none}
+.hero-badge .ic svg{width:24px;height:24px;stroke:var(--teal-600)}
+.hero-badge b{display:block;font-family:var(--ff-display);font-size:18px}
+.hero-badge span{font-size:12px;color:var(--ink-500)}
+.hero-wave{position:relative;display:block;width:100%;height:56px;margin-top:-1px}
+
+/* ===== STATS ===== */
+.stats-v2{padding:74px 0;background:var(--warm-50)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.stat-card{background:#fff;border:1px solid var(--warm-200);border-radius:20px;padding:34px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;transition:.3s}
+.stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.stat-card.stat-card--accent{background:var(--teal-600);border-color:transparent;color:#fff}
+.stat-card.stat-card--accent p{color:#fff}
+.stat-card.stat-card--accent .stat-ring-val{color:#fff}
+.stat-ring{position:relative;width:108px;height:108px}
+.stat-ring svg{width:100%;height:100%;display:block}
+.stat-ring-val{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:27px;font-weight:700;color:#fff}
+.stat-icon{width:56px;height:56px;border-radius:16px;background:var(--teal-100);display:grid;place-items:center}
+.stat-icon svg{width:28px;height:28px;stroke:var(--teal-600);fill:none}
+.stat-card b{font-family:var(--ff-display);font-size:clamp(34px,3.6vw,46px);color:var(--teal-600);line-height:1}
+.stat-card p{font-size:13.5px;font-weight:600;color:var(--ink-500);margin:0}
+@media(max-width:1080px){.stats-grid{grid-template-columns:1fr 1fr}.hero .wrap{grid-template-columns:1fr;padding-top:48px}.hero-visual{order:-1}.hero-photo{aspect-ratio:16/10}}
+@media(max-width:680px){.stats-grid{grid-template-columns:1fr 1fr}.hero-mini{gap:22px}.hero-badge{position:static;max-width:none;margin-top:14px}}
+
+/* ===== SERVICE CARD IMAGE ===== */
+.svc-photo{margin:-36px -36px 24px;height:200px;overflow:hidden}
+.svc-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:.5s}
+.svc-card:hover .svc-photo img{transform:scale(1.05)}
+
+/* ===== TEAM SECTION ===== */
+.team-banner{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);margin:8px 0 34px;max-height:380px}
+.team-banner img{width:100%;display:block;object-fit:cover}
+.docs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.doc-card{background:#fff;border:1px solid var(--warm-200);border-radius:18px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.doc-card:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:transparent}
+.doc-card .doc-photo{height:172px;background:linear-gradient(150deg,var(--navy-800),var(--teal-600));display:flex;align-items:center;justify-content:center;position:relative}
+.doc-card .doc-photo .ini{width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.45);display:grid;place-items:center;font-family:var(--ff-display);font-size:38px;font-weight:700;color:#fff}
+.doc-card .doc-photo .pin{position:absolute;bottom:12px;right:12px;width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.doc-card .doc-photo .pin svg{width:18px;height:18px;stroke:var(--teal-600);fill:none}
+.doc-card .doc-info{padding:20px 22px;display:flex;flex-direction:column;gap:4px}
+.doc-card .doc-info h3{font-size:18px;margin:0;font-family:var(--ff-display)}
+.doc-card .doc-info .role{font-size:11.5px;font-weight:700;color:var(--teal-600);text-transform:uppercase;letter-spacing:.05em}
+.doc-card .doc-info p{font-size:13.5px;color:var(--ink-500);margin-top:6px;line-height:1.5}
+@media(max-width:900px){.docs-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.docs-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a href="contact.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> <span data-ru="Анталия, Турция" data-ar="أنطاليا، تركيا">Antalya, Türkiye</span></a>
+    </div>
+    <div class="tb-right">
+      <a href="tel:+904444484"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg> 444 44 84</a>
+      <a href="mailto:info@medicalpark.com.tr" class="tb-mail"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> info@medicalpark.com.tr</a>
+      <div class="langs">
+        <button data-lang="en" class="on">EN</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="bt">
+        <b data-ru="Medical Park Antalya" data-ar="ميديكال بارك أنطاليا">Medical Park Antalya</b>
+        <span data-ru="ЦЕНТР ТРАНСПЛАНТАЦИИ" data-ar="مركز زراعة الأعضاء">ORGAN TRANSPLANT CENTER</span>
+      </span>
+    </a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html" class="active" data-ru="Главная" data-ar="الرئيسية">Home</a></li>
+        <li><a href="liver-transplant.html" data-ru="Печень" data-ar="زراعة الكبد">Liver Transplant</a></li>
+        <li><a href="kidney-transplant.html" data-ru="Почки" data-ar="زراعة الكلى">Kidney Transplant</a></li>
+        <li><a href="about.html" data-ru="О центре" data-ar="عن المركز">About</a></li>
+        <li><a href="contact.html" data-ru="Контакты" data-ar="اتصل بنا">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+904444484" class="nav-phone"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span>444 44 84</span></a>
+      <a href="#consult" class="btn btn--primary" data-ru="Консультация" data-ar="استشارة مجانية">Free Consultation</a>
+      <button class="burger" data-open-menu aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer">
+  <div class="scrim"></div>
+  <div class="panel">
+    <div class="d-head">
+      <span class="brand"><span class="bt"><b>Medical Park Antalya</b><span>ORGAN TRANSPLANT CENTER</span></span></span>
+      <button class="x" data-close-menu aria-label="Close">×</button>
+    </div>
+    <a href="index.html" class="active" data-ru="Главная" data-ar="الرئيسية">Home</a>
+    <a href="liver-transplant.html" data-ru="Печень" data-ar="زراعة الكبد">Liver Transplant</a>
+    <a href="kidney-transplant.html" data-ru="Почки" data-ar="زراعة الكلى">Kidney Transplant</a>
+    <a href="about.html" data-ru="О центре" data-ar="عن المركز">About</a>
+    <a href="contact.html" data-ru="Контакты" data-ar="اتصل بنا">Contact</a>
+    <a href="#consult" class="btn btn--primary btn--block" style="margin-top:14px" data-ru="Консультация" data-ar="استشارة مجانية">Free Consultation</a>
+    <div class="d-langs"><button data-lang="en" class="on">EN</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="eyebrow eyebrow--light" data-ru="Центр трансплантации органов · Анталия" data-ar="مركز زراعة الأعضاء · أنطاليا">Organ Transplant Center · Antalya</span>
+      <h1 data-ru="Второй шанс<br>на жизнь." data-ar="فرصة ثانية<br>للحياة.">A Second Chance<br>at Life.</h1>
+      <p class="hero-lead" data-ru="Пересадка печени и почек в Medical Park Antalya — более 400 успешных операций в год." data-ar="زراعة الكبد والكلى في ميديكال بارك أنطاليا — أكثر من 400 عملية ناجحة سنويًا.">Liver &amp; kidney transplantation at Medical Park Antalya — over 400 successful operations every year.</p>
+      <div class="hero-actions">
+        <a href="#consult" class="btn btn--warm btn--lg" data-ru="Бесплатная консультация" data-ar="استشارة مجانية">Free Consultation</a>
+        <a href="about.html" class="btn btn--ghost btn--lg" data-ru="О центре" data-ar="عن المركز">Our Center</a>
+      </div>
+      <div class="hero-mini">
+        <div><b>2008</b><span data-ru="год основания" data-ar="سنة التأسيس">Established</span></div>
+        <div><b>400+</b><span data-ru="операций в год" data-ar="عملية سنويًا">Transplants / year</span></div>
+        <div><b>90%</b><span data-ru="от живых доноров" data-ar="من متبرعين أحياء">Living donor</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo"><img src="img/liver.jpg" alt="Hands holding a liver — organ donation" loading="eager"></div>
+    </div>
+  </div>
+  <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 30 C 240 60 480 0 720 24 C 960 48 1200 8 1440 32 L1440 60 L0 60 Z" fill="var(--warm-50)"/></svg>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head sec-head--center reveal">
+      <span class="eyebrow eyebrow--center" data-ru="Направления" data-ar="خدماتنا">Our Services</span>
+      <h2 class="h2" data-ru="Трансплантация<br>органов" data-ar="زراعة<br>الأعضاء">Organ<br>Transplantation</h2>
+      <p class="lead" data-ru="Специализированная помощь при пересадке печени и почек — от первой консультации до полного восстановления." data-ar="رعاية متخصصة في زراعة الكبد والكلى — من الاستشارة الأولى حتى التعافي الكامل.">Specialized care for liver and kidney transplantation — from initial consultation through full recovery.</p>
+    </div>
+    <div class="services-grid">
+      <article class="svc-card reveal">
+        <div class="svc-photo"><img src="img/liver.jpg" alt="Liver transplant" loading="lazy"></div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 12c0-3 2.5-7 9-7s9 4 9 7-2.5 7-9 7-9-4-9-7Z"/><path d="M12 5v14"/><path d="M8 8c1 2 1 6 0 8"/><path d="M16 8c-1 2-1 6 0 8"/></svg></div>
+        <h3 data-ru="Пересадка печени" data-ar="زراعة الكبد">Liver Transplant</h3>
+        <p data-ru="Трансплантация печени от живого и кадаверного донора — для взрослых и детей. Опытная команда хирургов-трансплантологов." data-ar="زراعة الكبد من متبرع حي ومتوفى — للبالغين والأطفال. فريق جراحي متمرس في زراعة الأعضاء.">Living-donor and cadaveric liver transplantation for adults and children, by an experienced transplant surgical team.</p>
+        <a href="liver-transplant.html" class="more" data-ru="Подробнее <svg viewBox='0 0 24 24' fill='none' stroke-width='2'><path d='M5 12h14M13 6l6 6-6 6'/></svg>" data-ar="المزيد <svg viewBox='0 0 24 24' fill='none' stroke-width='2'><path d='M5 12h14M13 6l6 6-6 6'/></svg>">Learn more <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc-card reveal">
+        <div class="svc-photo"><img src="img/kidney-card.jpg" alt="Kidney transplant" loading="lazy"></div>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M7 4c-1 0-3 1-3 4s2 5 4 7l4 4 4-4c2-2 4-4 4-7s-2-4-3-4"/><path d="M12 19v-8"/><path d="M9 8h6"/></svg></div>
+        <h3 data-ru="Пересадка почки" data-ar="زراعة الكلى">Kidney Transplant</h3>
+        <p data-ru="Пересадка почки от живого и кадаверного донора. Подбор совместимости, опытные нефрологи и комплексный уход до и после операции." data-ar="زراعة الكلى من متبرع حي ومتوفى. توافق الأنسجة وأطباء كلى متمرسون ورعاية شاملة قبل وبعد العملية.">Living-donor and cadaveric kidney transplantation. Tissue matching, experienced nephrologists, and complete pre- and post-operative care.</p>
+        <a href="kidney-transplant.html" class="more" data-ru="Подробнее <svg viewBox='0 0 24 24' fill='none' stroke-width='2'><path d='M5 12h14M13 6l6 6-6 6'/></svg>" data-ar="المزيد <svg viewBox='0 0 24 24' fill='none' stroke-width='2'><path d='M5 12h14M13 6l6 6-6 6'/></svg>">Learn more <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats-v2">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-card stat-card--accent reveal">
+        <div class="stat-ring">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="9"></circle>
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="327" stroke-dashoffset="33" stroke-linecap="round" transform="rotate(-90 60 60)"></circle>
+          </svg>
+          <span class="stat-ring-val">90%</span>
+        </div>
+        <p data-ru="накилов от живых доноров" data-ar="من متبرعين أحياء">From living donors</p>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s-7-4.5-9-9a4.5 4.5 0 0 1 9-2 4.5 4.5 0 0 1 9 2c-2 4.5-9 9-9 9Z"/></svg></div>
+        <b data-count="400" data-suffix="+">0</b>
+        <p data-ru="операций в год" data-ar="عملية سنويًا">Transplants / year</p>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <b>2008</b>
+        <p data-ru="год основания центра" data-ar="سنة تأسيس المركز">Center established</p>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <b style="font-size:30px" data-ru="Самый низкий" data-ar="الأدنى">Lowest</b>
+        <p data-ru="уровень осложнений" data-ar="معدل المضاعفات">Complication rate</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY MEDICAL PARK ============ -->
+<section class="section" style="background:var(--warm-100)">
+  <div class="wrap">
+    <div class="split">
+      <div class="img-placeholder reveal" style="padding:0;overflow:hidden">
+        <img src="img/hospital.webp" alt="Medical Park Antalya Hospital Complex" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow" data-ru="Почему мы" data-ar="لماذا نحن">Why Medical Park</span>
+        <h2 class="h2" style="margin:16px 0 6px" data-ru="Мировой уровень<br>трансплантологии" data-ar="مركز زراعة<br>بمستوى عالمي">World-Class<br>Transplant Care</h2>
+        <div class="feat-list">
+          <div class="feat">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div>
+              <b data-ru="25+ лет опыта" data-ar="أكثر من 25 عامًا من الخبرة">25+ years of experience</b>
+              <p data-ru="Один из первых и крупнейших центров трансплантологии в Турции и Европе." data-ar="أحد أول وأكبر مراكز زراعة الأعضاء في تركيا وأوروبا.">One of the first and largest transplant centers in Turkey and Europe.</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <div>
+              <b data-ru="Минимальный уровень осложнений" data-ar="أقل معدل مضاعفات">Lowest complication rates</b>
+              <p data-ru="Официально признанный центр с самым низким уровнем побочных эффектов в Турции." data-ar="مركز معترف به رسميًا بأقل معدل آثار جانبية في تركيا.">Officially recognized as the center with the lowest side-effect rates in Turkey.</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></div>
+            <div>
+              <b data-ru="Международная команда" data-ar="فريق دولي">International medical team</b>
+              <p data-ru="Хирурги, прошедшие обучение в ведущих клиниках Японии, США и Европы." data-ar="جراحون تدربوا في أفضل المستشفيات في اليابان وأمريكا وأوروبا.">Surgeons trained at leading hospitals in Japan, the USA, and Europe.</p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 18c3-2 6-2 9 0s6 2 9 0"/><path d="M3 13c3-2 6-2 9 0s6 2 9 0"/><circle cx="18" cy="6" r="2.5"/></svg></div>
+            <div>
+              <b data-ru="Анталия — город у моря" data-ar="أنطاليا — مدينة على البحر">Antalya — a city by the sea</b>
+              <p data-ru="Восстановление в мягком средиземноморском климате, далеко от стресса." data-ar="التعافي في مناخ البحر الأبيض المتوسط المعتدل، بعيدًا عن التوتر.">Recover in a gentle Mediterranean climate, away from stress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head sec-head--center reveal">
+      <span class="eyebrow eyebrow--center" data-ru="Этапы лечения" data-ar="مراحل العلاج">How It Works</span>
+      <h2 class="h2" data-ru="Ваш путь к здоровью" data-ar="طريقك إلى الصحة">Your Path to Recovery</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n"></div>
+        <h3 data-ru="Заявка и консультация" data-ar="التقديم والاستشارة">Inquiry &amp; Consultation</h3>
+        <p data-ru="Отправьте медицинские документы — наши специалисты бесплатно оценят ваш случай." data-ar="أرسل تقاريرك الطبية — سيقيّم أطباؤنا حالتك مجانًا.">Submit your medical records — our specialists will evaluate your case free of charge.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n"></div>
+        <h3 data-ru="Приезд и обследование" data-ar="الوصول والفحص">Arrival &amp; Assessment</h3>
+        <p data-ru="Встреча в аэропорту, размещение и полное предоперационное обследование." data-ar="الاستقبال في المطار والإقامة والفحص الشامل قبل العملية.">Airport pickup, accommodation, and comprehensive pre-operative evaluation.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n"></div>
+        <h3 data-ru="Трансплантация" data-ar="عملية الزراعة">Transplant Surgery</h3>
+        <p data-ru="Операция в одной из 10 операционных, оборудованных по стандартам трансплантологии." data-ar="الجراحة في واحدة من 10 غرف عمليات مجهزة بمعايير زراعة الأعضاء.">Surgery in one of 10 operating theaters equipped to transplant standards.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n"></div>
+        <h3 data-ru="Восстановление" data-ar="التعافي">Recovery &amp; Follow-up</h3>
+        <p data-ru="Наблюдение в реанимации и палате, контроль после выписки и дистанционное сопровождение." data-ar="المراقبة في العناية المركزة والغرفة، والمتابعة بعد الخروج والرعاية عن بُعد.">ICU and ward monitoring, post-discharge checkups, and ongoing remote support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCTORS PREVIEW ============ -->
+<section class="section section--tight" style="background:var(--warm-100)">
+  <div class="wrap">
+    <div class="sec-head sec-head--center reveal">
+      <span class="eyebrow eyebrow--center" data-ru="Наши врачи" data-ar="أطباؤنا">Our Specialists</span>
+      <h2 class="h2" data-ru="Команда мирового уровня" data-ar="فريق عالمي المستوى">Meet the Team</h2>
+    </div>
+    <div class="team-banner reveal">
+      <img src="img/team.jpg" alt="Medical Park Antalya Organ Transplant Center team">
+    </div>
+    <div class="docs-grid">
+      <div class="doc-card reveal">
+        <div class="doc-photo"><span class="ini">İA</span><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 12c0-3 2.5-7 9-7s9 4 9 7-2.5 7-9 7-9-4-9-7Z"/><path d="M12 5v14"/></svg></span></div>
+        <div class="doc-info">
+          <h3>Prof. Dr. İbrahim Aliosmanoğlu</h3>
+          <div class="role" data-ru="Хирург-трансплантолог" data-ar="جراح زراعة الأعضاء">Transplant Surgeon · General Surgery</div>
+          <p data-ru="Пересадка печени и почек от живого и кадаверного доноров — взрослые и дети." data-ar="زراعة الكبد والكلى من متبرع حي ومتوفى — للبالغين والأطفال.">Living-donor &amp; cadaveric liver and kidney transplantation, adults and children.</p>
+        </div>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-photo"><span class="ini">HY</span><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 4c-1 0-3 1-3 4s2 5 4 7l4 4 4-4c2-2 4-4 4-7s-2-4-3-4"/><path d="M12 19v-8"/></svg></span></div>
+        <div class="doc-info">
+          <h3>Prof. Dr. Havva Asuman Yavuz</h3>
+          <div class="role" data-ru="Нефролог" data-ar="أخصائية أمراض الكلى">Nephrology Specialist</div>
+          <p data-ru="Подготовка донора и реципиента, наблюдение и лечение заболеваний почек." data-ar="تحضير المتبرع والمتلقي ومتابعة وعلاج أمراض الكلى.">Kidney transplant, donor &amp; recipient preparation and follow-up.</p>
+        </div>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-photo"><span class="ini">YT</span><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 12c0-3 2.5-7 9-7s9 4 9 7-2.5 7-9 7-9-4-9-7Z"/></svg></span></div>
+        <div class="doc-info">
+          <h3>Prof. Dr. Yaşar Tuna</h3>
+          <div class="role" data-ru="Гастроэнтеролог" data-ar="أخصائي الجهاز الهضمي">Gastroenterology Specialist</div>
+          <p data-ru="Заболевания печени, гепатиты, ЭРХПГ и ЭУЗИ — сопровождение до и после трансплантации." data-ar="أمراض الكبد والتهاب الكبد و ERCP و EUS — رعاية قبل وبعد الزراعة.">Liver disease, hepatitis, ERCP &amp; EUS — care before and after transplant.</p>
+        </div>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-photo"><span class="ini">EK</span><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M7 4c-1 0-3 1-3 4s2 5 4 7l4 4 4-4c2-2 4-4 4-7s-2-4-3-4"/><path d="M9 8h6"/></svg></span></div>
+        <div class="doc-info">
+          <h3>Op. Dr. Eyüp Mehmet Kılınç</h3>
+          <div class="role" data-ru="Хирург-трансплантолог" data-ar="جراح زراعة الأعضاء">Transplant Surgeon · General Surgery</div>
+          <p data-ru="Трансплантация почки от живого и кадаверного доноров." data-ar="زراعة الكلى من متبرع حي ومتوفى.">Living-donor and cadaveric kidney transplant surgery.</p>
+        </div>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-photo"><span class="ini">LY</span><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></span></div>
+        <div class="doc-info">
+          <h3>Dr. Levent Yücetin</h3>
+          <div class="role" data-ru="Координатор трансплантации" data-ar="منسق زراعة الأعضاء">Organ Transplant Coordinator</div>
+          <p data-ru="Сопровождение пациента на каждом этапе — от заявки до восстановления." data-ar="مرافقة المريض في كل مرحلة — من الطلب حتى التعافي.">Guides each patient through every stage — from inquiry to recovery.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px" class="reveal">
+      <a href="about.html" class="btn btn--outline btn--lg" data-ru="Подробнее о центре" data-ar="المزيد عن المركز">Learn More About Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSULTATION ============ -->
+<section class="consult section" id="consult">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow eyebrow--light" data-ru="Бесплатная оценка" data-ar="تقييم مجاني">Free Evaluation</span>
+      <h2 class="h2" data-ru="Получите план<br>лечения бесплатно" data-ar="احصل على خطة<br>العلاج مجانًا">Get Your Treatment<br>Plan for Free</h2>
+      <p class="lead" data-ru="Отправьте медицинские документы — наши врачи оценят ваш случай и предложат варианты лечения." data-ar="أرسل تقاريرك الطبية — سيقيّم أطباؤنا حالتك ويقترحون خيارات العلاج.">Submit your medical records — our doctors will evaluate your case and suggest treatment options.</p>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-ru="Бесплатная медицинская оценка" data-ar="تقييم طبي مجاني">Free medical evaluation</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-ru="Ответ в течение 24 часов" data-ar="الرد خلال 24 ساعة">Response within 24 hours</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-ru="Координатор на вашем языке" data-ar="منسق يتحدث لغتك">A coordinator who speaks your language</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span data-ru="Помощь с визой и перелётом" data-ar="المساعدة في التأشيرة والسفر">Visa and travel assistance</span></li>
+      </ul>
+    </div>
+    <div class="cform reveal">
+      <h3 data-ru="Бесплатная консультация" data-ar="استشارة مجانية">Free Consultation</h3>
+      <p class="sub" data-ru="Заполните форму — мы свяжемся с вами" data-ar="املأ النموذج — سنتواصل معك">Fill in the form — we will get in touch</p>
+      <form novalidate>
+        <div class="fg"><label data-ru="Имя" data-ar="الاسم">Name</label><input type="text" name="name" required placeholder="Your name" data-ru-ph="Ваше имя" data-ar-ph="اسمك"></input><span class="err" data-ru="Введите имя" data-ar="أدخل اسمك">Enter your name</span></div>
+        <div class="row2">
+          <div class="fg"><label data-ru="Телефон / WhatsApp" data-ar="الهاتف / واتساب">Phone / WhatsApp</label><input type="tel" name="phone" required placeholder="+1 ___ ___ ____"></input><span class="err" data-ru="Введите номер" data-ar="أدخل رقمك">Enter a valid number</span></div>
+          <div class="fg"><label data-ru="Процедура" data-ar="الإجراء">Procedure</label><select name="service"><option data-ru="Пересадка печени" data-ar="زراعة الكبد">Liver Transplant</option><option data-ru="Пересадка почки" data-ar="زراعة الكلى">Kidney Transplant</option><option data-ru="Не знаю" data-ar="غير محدد">Not sure yet</option></select></div>
+        </div>
+        <div class="fg"><label data-ru="Сообщение (необязательно)" data-ar="رسالة (اختياري)">Message <span style="font-weight:500;color:var(--ink-300)">(optional)</span></label><textarea name="msg" rows="3" placeholder="Describe your situation" data-ru-ph="Опишите вашу ситуацию" data-ar-ph="صف حالتك"></textarea></div>
+        <button type="submit" class="btn btn--warm btn--block btn--lg" data-ru="Отправить заявку" data-ar="إرسال الطلب">Send Request</button>
+        <p class="consent" data-ru="Нажимая кнопку, вы соглашаетесь с обработкой персональных данных." data-ar="بالنقر على الزر، توافق على معالجة بياناتك الشخصية.">By clicking the button you agree to the processing of personal data.</p>
+      </form>
+      <div class="ok">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h3 data-ru="Заявка отправлена!" data-ar="تم إرسال الطلب!">Request sent!</h3>
+        <p data-ru="Спасибо. Координатор свяжется с вами в течение 24 часов." data-ar="شكرًا. سيتواصل معك المنسق خلال 24 ساعة.">Thank you. A coordinator will contact you within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <a href="index.html" class="brand">
+          <span class="bt"><b style="color:#fff">Medical Park Antalya</b><span>ORGAN TRANSPLANT CENTER</span></span>
+        </a>
+        <p class="about" data-ru="Ведущий центр трансплантации органов в Турции и Европе. Дарим второй шанс на жизнь." data-ar="مركز رائد لزراعة الأعضاء في تركيا وأوروبا. نمنح فرصة ثانية للحياة.">A leading organ transplant center in Turkey and Europe. Giving patients a second chance at life.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22.5 6.5a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.5 2.8 2.8 0 0 0 2 2c1.6.5 8.5.5 8.5.5s6.9 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.5Z"/><polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="#fff" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-ru="Услуги" data-ar="خدماتنا">Services</h4>
+        <ul>
+          <li><a href="liver-transplant.html" data-ru="Пересадка печени" data-ar="زراعة الكبد">Liver Transplant</a></li>
+          <li><a href="kidney-transplant.html" data-ru="Пересадка почки" data-ar="زراعة الكلى">Kidney Transplant</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ru="Центр" data-ar="المركز">Center</h4>
+        <ul>
+          <li><a href="about.html" data-ru="О нас" data-ar="عنا">About Us</a></li>
+          <li><a href="contact.html" data-ru="Контакты" data-ar="اتصل بنا">Contact</a></li>
+          <li><a href="#consult" data-ru="Консультация" data-ar="استشارة">Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-ru="Контакты" data-ar="اتصل بنا">Contact</h4>
+        <ul>
+          <li class="contact-li"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-ru="Фенер мах., Текелиоглу кад. №7, Муратпаша, Анталия" data-ar="حي فنار، شارع تكلي أوغلو رقم 7، مراد باشا، أنطاليا">Fener mah., Tekelioğlu cad. No:7, Muratpaşa, Antalya</span></li>
+          <li class="contact-li"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 4h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>444 44 84</li>
+          <li class="contact-li"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@medicalpark.com.tr</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span data-ru="© 2026 Medical Park Antalya. Все права защищены." data-ar="© 2026 ميديكال بارك أنطاليا. جميع الحقوق محفوظة.">© 2026 Medical Park Antalya. All rights reserved.</span>
+      <span data-ru="Политика конфиденциальности" data-ar="سياسة الخصوصية">Privacy Policy</span>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky contact -->
+<div class="sticky-wa">
+  <a class="wa" href="https://wa.me/904444484" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2 .8.7 1.5.9 1.8 1 .2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.9-.1 1.5Z"/></svg></a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
